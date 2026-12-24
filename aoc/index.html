@@ -1,837 +1,173 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-91Y5TKY8RS"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-91Y5TKY8RS');
-</script>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Support Architect of Calm | Felisa &quot;Fee&quot; Wiley</title>
-<meta name="description" content="Help bring Architect of Calm from manuscript to print. Support editor, design, and production for Felisa &quot;Fee&quot; Wiley's book built from real conversations about calm.">
-<meta property="og:site_name" content="Felisa &quot;Fee&quot; Wiley">
-<meta property="og:title" content="Support Architect of Calm | Felisa &quot;Fee&quot; Wiley">
-<meta property="og:description" content="Support Felisa &quot;Fee&quot; Wiley's book Architect of Calm. Funds editor, design, and production to bring it to print.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://feewiley.co/aoc/">
-<meta property="og:image" content="https://feewiley.co/assets/images/profile_pic.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Support Architect of Calm | Felisa &quot;Fee&quot; Wiley">
-<meta name="twitter:description" content="Support Felisa &quot;Fee&quot; Wiley's book Architect of Calm: editor, design, and production.">
-<meta name="twitter:image" content="https://feewiley.co/assets/images/profile_pic.jpg">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Architect of Calm with Felisa Wiley | Podcast</title>
+<meta name="description" content="Architect of Calm with Felisa Wiley. Conversations about the science of stress and how people build calm into lives that aren't slowing down.">
 <link rel="canonical" href="https://feewiley.co/aoc/">
-<link rel="icon" href="../assets/images/favicon.ico" type="image/x-icon">
-<link rel="icon" href="../assets/images/favicon-32x32.png" sizes="32x32" type="image/png">
-<link rel="icon" href="../assets/images/favicon-16x16.png" sizes="16x16" type="image/png">
-<link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png">
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600&family=DM+Mono:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Architect of Calm with Felisa Wiley">
+<meta property="og:description" content="The science of stress and what actually works in real life.">
+<meta property="og:url" content="https://feewiley.co/aoc/">
+<meta property="og:image" content="https://feewiley.co/assets/images/aoc-show-detail.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root {
-  --teal-deep:  #1e3d40;
-  --teal-dark:  #162e30;
-  --teal-mid:   #2a5254;
-  --teal-muted: #a8c4c0;
-  --amber:      #e8b84b;
-  --amber-dim:  #c49a30;
-  --off-white:  #f0ebe0;
-  --off-dim:    #c8c2b2;
-  --ink:        #0e1e1f;
-}
-
-* { margin: 0; padding: 0; box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-
-body {
-  background: var(--teal-deep);
-  color: var(--off-white);
-  font-family: 'EB Garamond', serif;
-  overflow-x: hidden;
-}
-
-body::before {
-  content: '';
-  position: fixed;
-  inset: 0;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.72' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
-  pointer-events: none;
-  z-index: 0;
-}
-
-/* ── NAV ── */
-nav {
-  position: fixed;
-  top: 0; left: 0; right: 0;
-  z-index: 100;
-  padding: 28px 56px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  background: linear-gradient(to bottom, rgba(14,30,31,0.95) 0%, transparent 100%);
-}
-
-.nav-name {
-  font-family: 'DM Mono', monospace;
-  font-size: 11px;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--off-white);
-  text-decoration: none;
-}
-
-.nav-links {
-  display: flex;
-  gap: 32px;
-  list-style: none;
-  align-items: center;
-}
-
-.nav-links a {
-  font-family: 'DM Mono', monospace;
-  font-size: 11px;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--teal-muted);
-  font-weight: 600;
-  text-decoration: none;
-  transition: color 0.2s;
-}
-
-.nav-links a:hover,
-.nav-links a.active { color: var(--amber); }
-
-.nav-links a.nav-aoc {
-  color: var(--amber);
-}
-
-.nav-links a.nav-aoc:hover { color: var(--teal-muted); }
-
-/* ── BOOK INTRO (two columns) ── */
-.book-intro {
-  position: relative;
-  z-index: 1;
-  padding: 140px 56px 72px;
-  animation: fadeUp 0.7s ease both;
-}
-
-.book-eyebrow {
-  font-family: 'DM Mono', monospace;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--amber);
-  opacity: 0.8;
-  margin-bottom: 24px;
-}
-
-.book-intro h1 {
-  font-size: clamp(48px, 7vw, 80px);
-  font-weight: 800;
-  line-height: 0.9;
-  letter-spacing: -0.02em;
-  margin-bottom: 28px;
-}
-
-.book-intro h1 em {
-  font-weight: 400;
-  font-style: italic;
-  color: var(--amber);
-}
-
-.book-rule {
-  width: 40px;
-  height: 1px;
-  background: var(--amber);
-  opacity: 0.5;
-  margin-bottom: 40px;
-}
-
-.book-columns {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: clamp(40px, 6vw, 80px);
-  align-items: stretch;
-}
-
-.book-col {
-  display: flex;
-  flex-direction: column;
-}
-
-.book-col-label {
-  font-family: 'DM Mono', monospace;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--amber);
-  opacity: 0.8;
-  margin-bottom: 24px;
-}
-
-.book-col p {
-  font-size: 19px;
-  line-height: 1.75;
-  color: var(--teal-muted);
-  margin: 0 0 1.25em;
-}
-.book-col p:last-child { margin-bottom: 0; }
-.book-col p strong { color: var(--off-white); font-weight: 500; }
-
-.book-tagline {
-  margin-top: auto;
-  padding-top: 1.75em;
-}
-
-/* ── PROGRESS ── */
-.progress-section {
-  display: none;
-  position: relative;
-  z-index: 1;
-  padding: 64px 56px 48px;
-  max-width: 52rem;
-  margin: 0 auto;
-  text-align: center;
-  border-top: 1px solid rgba(168, 196, 192, 0.1);
-  animation: fadeUp 0.7s 0.1s ease both;
-}
-
-.progress-section .progress-label {
-  color: var(--amber);
-  opacity: 0.85;
-}
-
-.progress-label {
-  font-family: 'DM Mono', monospace;
-  font-size: 12px;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--teal-muted);
-  margin-bottom: 12px;
-}
-
-.progress-bar {
-  width: 100%;
-  height: 3px;
-  background: rgba(168,196,192,0.15);
-  border-radius: 2px;
-  margin-bottom: 14px;
-  overflow: hidden;
-}
-
-.progress-fill {
-  height: 100%;
-  width: 15%;
-  background: var(--amber);
-  border-radius: 2px;
-}
-
-.progress-stats {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 48px;
-}
-
-.stat-number {
-  font-size: 30px;
-  font-weight: 700;
-  color: var(--off-white);
-  line-height: 1;
-}
-
-.stat-label {
-  font-family: 'DM Mono', monospace;
-  font-size: 11px;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--teal-muted);
-  margin-top: 3px;
-}
-
-/* ── TIERS ── */
-.tiers-section {
-  position: relative;
-  z-index: 1;
-  padding: 56px 56px 100px;
-}
-
-.tiers-heading {
-  font-family: 'DM Mono', monospace;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--amber);
-  opacity: 0.85;
-  margin-bottom: 28px;
-  text-align: center;
-}
-
-.tiers-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 2px;
-}
-
-/* bottom row: 3 tiers centered */
-.tiers-grid-bottom {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 2px;
-  margin-top: 2px;
-}
-
-.tier {
-  background: var(--teal-dark);
-  padding: 32px 28px 36px;
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-  border: 1px solid transparent;
-  transition: background 0.2s, border-color 0.2s;
-  position: relative;
-  --tier-text: var(--teal-muted);
-  --tier-btn-text: var(--teal-muted);
-  --tier-btn-border: rgba(168, 196, 192, 0.35);
-}
-
-.tiers-grid .tier:nth-child(odd),
-.tiers-grid-bottom .tier:nth-child(even) {
-  --tier-text: var(--off-white);
-  --tier-btn-text: var(--off-white);
-  --tier-btn-border: rgba(240, 235, 224, 0.35);
-}
-
-.tiers-grid .tier:nth-child(even),
-.tiers-grid-bottom .tier:nth-child(odd) {
-  --tier-text: var(--teal-muted);
-  --tier-btn-text: var(--teal-muted);
-  --tier-btn-border: rgba(168, 196, 192, 0.35);
-}
-
-.tier:hover,
-.tier.featured:hover,
-.tier.headline:hover {
-  background: var(--teal-mid);
-  border-color: rgba(232, 184, 75, 0.12);
-}
-
-.tier.featured {
-  background: rgba(232,184,75,0.07);
-  border: 1px solid rgba(232,184,75,0.28);
-}
-
-.tier.headline {
-  background: rgba(232,184,75,0.04);
-  border: 1px solid rgba(232,184,75,0.15);
-  grid-column: span 1;
-}
-
-.tier-badge {
-  display: inline-block;
-  font-family: 'DM Mono', monospace;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--ink);
-  background: var(--amber);
-  padding: 5px 10px;
-  align-self: flex-start;
-  margin-bottom: -4px;
-}
-
-.tier-number {
-  font-family: 'DM Mono', monospace;
-  font-size: 11px;
-  letter-spacing: 0.2em;
-  color: var(--amber);
-  opacity: 0.5;
-}
-
-.tier-price {
-  display: flex;
-  align-items: baseline;
-  gap: 3px;
-  line-height: 1;
-}
-
-.tier-currency {
-  font-family: 'DM Mono', monospace;
-  font-size: 13px;
-  color: var(--tier-text);
-  align-self: flex-start;
-  margin-top: 6px;
-}
-
-.tier-amount {
-  font-size: 44px;
-  font-weight: 800;
-  color: var(--tier-text);
-  line-height: 1;
-}
-
-.tier-name {
-  font-size: 18px;
-  font-weight: 700;
-  color: var(--tier-text);
-  line-height: 1.1;
-}
-
-.tier-desc {
-  font-size: 17px;
-  color: var(--tier-text);
-  line-height: 1.55;
-  font-style: italic;
-}
-
-.tier-perks {
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 7px;
-}
-
-.tier-perks li {
-  font-family: 'DM Mono', monospace;
-  font-size: 13px;
-  letter-spacing: 0.03em;
-  color: var(--tier-text);
-  display: flex;
-  gap: 10px;
-  align-items: flex-start;
-  line-height: 1.5;
-}
-
-.tier-perks li::before {
-  content: '-';
-  color: var(--amber);
-  opacity: 0.65;
-  flex-shrink: 0;
-}
-
-.tier-btn {
-  display: block;
-  padding: 13px 20px;
-  border: 1px solid var(--tier-btn-border);
-  background: transparent;
-  color: var(--tier-btn-text);
-  font-family: 'DM Mono', monospace;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  text-align: center;
-  text-decoration: none;
-  cursor: pointer;
-  transition: all 0.2s;
-  margin-top: auto;
-}
-
-.tier-btn:hover {
-  background: var(--amber);
-  border-color: var(--amber);
-  color: var(--ink);
-}
-
-.tier.featured .tier-btn,
-.tier.headline .tier-btn {
-  background: var(--amber);
-  border-color: var(--amber);
-  color: var(--ink);
-}
-
-.tier.featured .tier-btn:hover,
-.tier.headline .tier-btn:hover {
-  background: var(--amber-dim);
-  border-color: var(--amber-dim);
-}
-
-/* ── THE ASK ── */
-.ask-section {
-  position: relative;
-  z-index: 1;
-  padding: 64px 56px 72px;
-  max-width: 52rem;
-  margin-left: auto;
-  margin-right: auto;
-  border-top: 1px solid rgba(168, 196, 192, 0.1);
-  animation: fadeUp 0.7s 0.15s ease both;
-}
-
-.ask-panel {
-  text-align: center;
-  padding: clamp(40px, 6vw, 56px) clamp(28px, 5vw, 48px);
-  background: rgba(232, 184, 75, 0.06);
-  border: 1px solid rgba(232, 184, 75, 0.22);
-}
-
-.ask-eyebrow {
-  font-family: 'DM Mono', monospace;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--amber);
-  opacity: 0.9;
-  margin-bottom: 24px;
-}
-
-.ask-heading {
-  font-size: clamp(34px, 5vw, 48px);
-  font-weight: 800;
-  color: var(--off-white);
-  margin-bottom: 28px;
-  line-height: 1.15;
-}
-
-.ask-heading em { font-style: italic; color: var(--amber); }
-
-.ask-body {
-  font-size: clamp(18px, 2.2vw, 21px);
-  line-height: 1.8;
-  color: var(--teal-muted);
-  max-width: 36rem;
-  margin: 0 auto;
-}
-
-.ask-closer {
-  display: block;
-  margin-top: 1.75em;
-  font-size: clamp(22px, 3.2vw, 28px);
-  font-weight: 600;
-  font-style: italic;
-  color: var(--amber);
-  line-height: 1.35;
-}
-
-.ask-cta {
-  display: inline-block;
-  margin-top: 1.75em;
-  font-family: 'DM Mono', monospace;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  color: var(--off-white);
-  text-decoration: none;
-  border: 1px solid rgba(168, 196, 192, 0.35);
-  padding: 12px 22px;
-  transition: color 0.2s, border-color 0.2s, background 0.2s;
-}
-.ask-cta:hover {
-  color: var(--ink);
-  background: var(--amber);
-  border-color: var(--amber);
-}
-
-/* ── THANKS ── */
-.thanks-section {
-  position: relative;
-  z-index: 1;
-  padding: 56px 56px 80px;
-  max-width: 42rem;
-  margin: 0 auto;
-  text-align: center;
-  border-top: 1px solid rgba(168, 196, 192, 0.1);
-}
-
-.thanks-section p {
-  font-size: 19px;
-  line-height: 1.75;
-  color: var(--teal-muted);
-  margin-bottom: 1.25em;
-}
-.thanks-section p:last-child { margin-bottom: 0; }
-.thanks-section strong { color: var(--off-white); font-weight: 500; }
-
-.thanks-sign {
-  margin-top: 1.5em;
-  font-size: 21px;
-  font-style: italic;
-  color: var(--amber);
-}
-
-/* ── FOOTER ── */
-footer {
-  position: relative;
-  z-index: 1;
-  padding: 32px 56px;
-  border-top: 1px solid rgba(168,196,192,0.2);
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 12px;
-}
-
-footer p {
-  font-family: 'DM Mono', monospace;
-  font-size: 11px;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--teal-muted);
-}
-
-footer a {
-  font-family: 'DM Mono', monospace;
-  font-size: 11px;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--off-white);
-  font-weight: 600;
-  text-decoration: none;
-  transition: color 0.2s;
-}
-footer a:hover { color: var(--amber); }
-
-@keyframes fadeUp {
-  from { opacity: 0; transform: translateY(16px); }
-  to   { opacity: 1; transform: translateY(0); }
-}
-
-@media (max-width: 768px) {
-  nav { padding: 20px 24px; }
-  .nav-links { gap: 20px; flex-wrap: wrap; justify-content: flex-end; }
-  .book-intro, .ask-section, .progress-section, .tiers-section, .thanks-section { padding-left: 28px; padding-right: 28px; }
-  .book-columns { grid-template-columns: 1fr; gap: 48px; }
-  .tiers-grid, .tiers-grid-bottom { grid-template-columns: 1fr; }
-  footer { padding: 24px 28px; flex-direction: column; gap: 8px; }
-}
+@font-face{font-family:EB Garamond;src:url('/assets/fonts/EBGaramond-Variable.ttf') format('truetype');font-weight:400 800;font-style:normal;font-display:swap}
+:root{--deep:#133d39;--dark:#102e2c;--gold:#f0b066;--cream:#fbf1de;--muted:#d1dfd7;--line:#4d6d66;--paper:#f7edd9;--paper-muted:#53655c;--sans:'DM Mono',monospace;--serif:'EB Garamond',Georgia,serif;--wide:1140px}
+*{box-sizing:border-box}body{margin:0;background:var(--deep);color:var(--cream);font:400 21px/1.46 var(--serif)}img{max-width:100%;display:block}a{color:inherit;text-underline-offset:.2em}a:hover{text-decoration-thickness:.11em}a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:5px}.paper a:focus-visible,.paper summary:focus-visible{outline-color:var(--deep)}.skip{position:absolute;left:1em;top:-8em;z-index:2;padding:.5em;background:var(--paper);color:var(--dark)}.skip:focus{top:1em}.wrap{width:min(var(--wide),100% - 80px);margin:auto}.mono{font:500 .72rem/1.4 var(--sans);letter-spacing:.13em;text-transform:uppercase}.header{background:var(--dark);border-bottom:1px solid #3c5c54}.header .wrap{display:flex;justify-content:space-between;align-items:center;min-height:68px;gap:16px}.home{font-size:1.42rem;text-decoration:none;white-space:nowrap}.topnav{display:flex;gap:22px;align-items:center;flex-wrap:wrap}.topnav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;color:var(--muted)}.topnav a[aria-current]{color:var(--gold)}
+.hero{position:relative;isolation:isolate;background:radial-gradient(ellipse at 77% 58%,#285750 0,transparent 61%),var(--deep);padding:78px 0 78px;overflow:hidden}.hero-grid{position:relative;z-index:1}.hero-copy{max-width:570px}.label{color:var(--gold);margin:0 0 14px}.hero h1{font-size:clamp(3.85rem,7.5vw,7.1rem);font-weight:600;letter-spacing:-.055em;line-height:.82;margin:0 0 21px}.hero h1 span{display:block}.hero h1 em{font-weight:400;color:var(--gold)}.byline{margin:0 0 23px;color:var(--gold);font-size:.83rem}.lede{max-width:465px;color:var(--muted);font-size:1.45rem;line-height:1.32;margin:0 0 24px}.hero-art{position:absolute;inset:0;z-index:-1;pointer-events:none}.hero-art img{width:min(51vw,760px);height:76%;margin-left:auto;margin-right:max(19px,calc((100vw - 1270px)/2));object-fit:contain;object-position:center bottom;position:absolute;bottom:0;right:0;filter:brightness(.90) saturate(.86) contrast(.91);opacity:.93}.hero-art::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#133d39 1%,rgba(19,61,57,.94) 24%,rgba(19,61,57,.44) 48%,rgba(19,61,57,0) 62%),linear-gradient(0deg,#133d39 0,transparent 38%)}.button-group{display:flex;gap:8px;flex-wrap:wrap}.btn{font:500 .73rem/1.25 var(--sans);min-height:46px;display:inline-flex;align-items:center;justify-content:center;padding:9px 14px;text-decoration:none;border:1px solid #86a49a;color:var(--cream);transition:background-color .15s,color .15s}.btn:hover{background:#254e46;color:#fff}.btn.primary{background:var(--gold);color:#1b3027;border-color:var(--gold)}.btn.primary:hover{background:#ffce91}.jump{display:inline-block;color:var(--muted);font-size:1rem;margin-top:14px}
+.paper{background:var(--paper);color:var(--dark)}section{scroll-margin-top:1em}.latest{padding:62px 0}.latest-grid{display:grid;grid-template-columns:.62fr 1.38fr;gap:42px;align-items:center}.episode-art{width:min(100%,290px);height:auto;border:1px solid #6a8271}.paper .label{color:#5b674d}.section-title{font-size:clamp(2.8rem,5.6vw,4.8rem);font-weight:500;line-height:.92;letter-spacing:-.042em;margin:.13em 0 .36em}.episode-title{font-size:clamp(1.7rem,3.4vw,2.7rem);font-weight:600;line-height:1.03;max-width:670px;margin:0 0 10px}.meta{color:var(--paper-muted);margin:0 0 13px}.summary{max-width:670px;margin:0 0 13px;font-size:1.19rem;line-height:1.38}.paper .btn.listen{background:var(--deep);border-color:var(--deep);color:var(--cream);margin:6px 12px 0 0}.paper .btn.listen:hover{background:#24534a}.episode-link{display:inline-flex;min-height:44px;align-items:center;font-size:1.04rem;font-weight:600}.archive{border-top:1px solid #c7c5ae;padding:52px 0 62px}.archive-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:24px}.archive-head p{margin:0}.seasons{border-top:1px solid #b9bfae}.season{border-bottom:1px solid #b9bfae}.season summary{cursor:pointer;list-style:none;min-height:64px;display:flex;justify-content:space-between;align-items:center;gap:14px;font-size:1.42rem;font-weight:600}.season summary::-webkit-details-marker{display:none}.season summary::after{content:'+';font:500 1.22rem var(--sans);color:#3b6457}.season[open] summary::after{content:'−'}.episode-list{list-style:none;padding:0;margin:0 0 10px}.episode-row a{display:grid;grid-template-columns:4.1rem 1fr auto;gap:15px;align-items:center;min-height:57px;border-top:1px solid #d9d5bf;text-decoration:none;padding:8px 0}.episode-row a:hover .row-name{text-decoration:underline}.row-label,.row-end{font:400 .7rem/1.4 var(--sans);color:var(--paper-muted)}.row-end{white-space:nowrap}.row-name{font-size:1.11rem;line-height:1.2;font-weight:600}
+.host{padding:63px 0;background:var(--deep);border-bottom:1px solid var(--line)}.host-grid{display:grid;grid-template-columns:175px 1fr;gap:32px;align-items:center}.host img{width:150px;height:150px;border-radius:50%;object-fit:cover;object-position:center 35%;border:1px solid #9ea99a}.host h2{margin:0 0 8px;font-size:2.5rem;line-height:1}.host p:not(.label){max-width:680px;margin:0 0 12px;color:var(--muted)}.host a{color:var(--gold)}.footer{background:var(--dark);padding:33px 0 42px}.footer-top,.footer-bottom{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}.footer strong{font-weight:600}.footer .by{color:var(--muted);font-size:1.03rem;margin-left:8px}.footer-links{display:flex;align-items:center;gap:16px;flex-wrap:wrap}.footer-links a{display:inline-flex;align-items:center;min-height:44px}.footer-bottom{border-top:1px solid var(--line);padding-top:12px;margin-top:14px;color:var(--muted);font-size:1rem}.footer-bottom a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:760px){.wrap{width:calc(100% - 38px)}.header .wrap{min-height:58px}.topnav{gap:12px;font-size:.61rem}.topnav a.hidemobile{display:none}.home{font-size:1.13rem}.hero{padding:42px 0 0;background:var(--deep)}.hero h1{font-size:clamp(3.4rem,15vw,6.5rem)}.lede{font-size:1.28rem}.hero-art{position:relative;inset:auto;width:100%;height:clamp(180px,56vw,300px);margin-top:7px;background:radial-gradient(ellipse at 50% 68%,#244e49 7%,transparent 63%)}.hero-art img{height:100%;width:min(100%,440px);margin:0;right:50%;transform:translateX(50%);object-position:center bottom}.hero-art::after{background:linear-gradient(0deg,#133d39 0,transparent 39%)}.latest{padding:40px 0}.latest-grid{grid-template-columns:1fr;gap:14px}.episode-art{order:2;width:min(58%,210px);margin-top:6px}.archive{padding:36px 0 42px}.archive-head{display:block}.archive-head a{display:inline-block;margin-top:10px}.episode-row a{grid-template-columns:2.45rem 1fr;gap:8px}.row-end{display:none}.host{padding:42px 0}.host-grid{grid-template-columns:75px 1fr;gap:14px;align-items:start}.host img{width:68px;height:68px}.host h2{font-size:2.1rem}.host p:not(.label){font-size:1.09rem}}
+
+/* Full-width, episode-cover-inspired hero */
+.cover-hero{padding:34px 0 42px;background:radial-gradient(ellipse at 75% 58%,#28554d 0,transparent 69%),var(--deep)}
+.host-cover{margin:auto;padding:clamp(15px,2.8vw,35px);background:#133734;border:1px solid #b59d68;box-shadow:0 16px 36px #0e292546}
+.host-cover h1{font-size:clamp(2.62rem,7.5vw,6.4rem);line-height:.95;margin:0 0 clamp(14px,2.4vw,29px);font-weight:550;letter-spacing:-.05em}
+.cover-scene{position:relative;display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(12px,4vw,55px);min-height:340px;padding:clamp(19px,4.3vw,53px) clamp(15px,5vw,64px) 34px;overflow:hidden;background:linear-gradient(138deg,#eedeb9,#d7ac70);color:#173f36}
+.cover-copy{position:relative;align-self:center;z-index:1;padding-bottom:12px}.cover-kicker{color:#315749;margin:0 0 14px;font-size:.7rem}.cover-description{margin:0;max-width:560px;font-size:clamp(1.29rem,2.9vw,2.07rem);line-height:1.19;font-weight:520;text-wrap:pretty}
+.cover-arch{position:relative;align-self:end;justify-self:center;width:min(100%,235px);height:278px;margin:0 0 -35px;border-radius:50% 50% 0 0 / 36% 36% 0 0;overflow:hidden;background:#646e5c;isolation:isolate}
+.cover-arch img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 19%;filter:url(#cover-duotone)}
+.cover-caption{position:relative;z-index:1;width:min(95%,570px);margin:-11px 0 0;background:#f5e9cf;color:#173f36;padding:12px 34px 14px;clip-path:polygon(0 0,96% 0,100% 23%,100% 100%,0 100%)}.cover-caption .mono{display:block;color:#36594d;font-size:.63rem;letter-spacing:.24em;margin-bottom:5px}.cover-caption strong{font-size:clamp(2.05rem,4.2vw,3.3rem);line-height:1.04;font-weight:600}
+.cover-footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px 16px;margin-top:17px}.cover-footer .jump{margin:0;display:inline-flex;min-height:44px;align-items:center;font-size:calc(1rem + 2pt)}
+@media(max-width:760px){.cover-hero{padding:19px 0 24px}.host-cover{width:calc(100% - 26px)}.cover-scene{grid-template-columns:minmax(0,1.42fr) minmax(0,.92fr);min-height:0;gap:9px;padding:21px 13px 33px}.cover-copy{padding-bottom:0}.cover-kicker{font-size:.58rem;margin-bottom:10px}.cover-description{font-size:clamp(1.03rem,4.4vw,1.43rem);line-height:1.15}.cover-arch{height:clamp(145px,39vw,215px);margin-bottom:-33px}.cover-caption{padding:10px 17px 11px;width:96%}.cover-caption .mono{font-size:.55rem}.cover-footer{margin-top:13px}.cover-footer .button-group{gap:6px}.cover-footer .btn{font-size:.66rem;min-height:44px;padding:8px 11px}}
+@media(max-width:355px){.host-cover h1{font-size:2.08rem}.cover-scene{grid-template-columns:minmax(0,1.6fr) minmax(0,.86fr)}.cover-arch{height:120px}.cover-caption strong{font-size:1.8rem}}
+/* Keep the cover dimensions while dialing back non-link typography. */
+.host-cover{width:min(1280px,100% - 64px)}
+.host-cover h1{font-size:clamp(1.9rem,calc(7.5vw - 12px),5.65rem);min-height:clamp(2.5rem,7.4vw,6.08rem);display:block;font-weight:500}
+.cover-kicker{font-size:.61rem}
+.cover-description{font-size:clamp(1.03rem,calc(2.9vw - 12px),1.32rem);max-width:480px;line-height:1.42;font-weight:500}
+.cover-caption{min-height:100px;display:flex;flex-direction:column;justify-content:center}
+.cover-caption strong{font-size:clamp(1.5rem,calc(4.2vw - 12px),2.55rem);font-weight:550}
+.cover-caption .mono{font-size:.57rem}
+@media(max-width:760px){.host-cover{width:calc(100% - 18px)}.host-cover h1{min-height:2.5rem}.cover-scene{min-height:254px}.cover-kicker,.cover-caption .mono{font-size:.55rem}.cover-description{font-size:1rem;line-height:1.18}.cover-caption{min-height:75px}}
+@media(max-width:355px){.host-cover h1{font-size:1.72rem;min-height:2rem}.cover-scene{min-height:254px}.cover-caption{min-height:70px}}
+.cover-kicker{font-size:calc(.90rem + 2pt)}
+.cover-footer .btn{font-size:calc(.73rem + 3.4pt)}
+@media(max-width:760px){.cover-kicker{font-size:calc(.73rem + 2pt)}.cover-footer{justify-content:flex-start;gap:6px 8px}.cover-footer .button-group{display:contents}.cover-footer .btn{font-size:calc(.66rem + 3.4pt);padding-inline:5px;letter-spacing:-.025em}.cover-footer .jump{margin-left:auto;white-space:nowrap}}
+.cover-hero{padding:20px 0 26px}.host-cover{padding:clamp(12px,2.3vw,28px)}
+.host-cover h1{min-height:0;margin-bottom:clamp(13px,1.6vw,22px)}
+.cover-scene{grid-template-columns:minmax(0,1fr) minmax(124px,18%);gap:clamp(14px,2vw,28px);padding:21px clamp(14px,3.2vw,43px) 22px;min-height:206px}
+.cover-copy{padding-bottom:0}.cover-description{max-width:none}
+.cover-arch{width:min(100%,185px);height:177px;margin-bottom:-22px}
+.cover-caption{min-height:0;padding-top:10px;padding-bottom:12px}.cover-footer{margin-top:12px}
+@media(max-width:760px){.cover-hero{padding:13px 0 17px}.host-cover{padding:13px}.cover-scene{grid-template-columns:minmax(0,1.95fr) minmax(0,1fr);gap:9px;min-height:0;padding:15px 12px 19px}.cover-kicker{margin-bottom:8px}.cover-arch{height:clamp(106px,32vw,161px);margin-bottom:-19px}.cover-caption{padding-block:8px 9px}.cover-footer{margin-top:10px}}
+#latest-heading{font-size:clamp(calc(2.8rem - 2pt),calc(5.6vw - 2pt),calc(4.8rem - 2pt))}
+@media(max-width:760px){.host-content{display:contents}.host-grid{align-items:center}.host-story{grid-column:1/-1}}
 </style>
 </head>
 <body>
-
-<nav>
-  <a href="/" class="nav-name">Fee Wiley</a>
-  <ul class="nav-links">
-    <li><a href="/resume/">Resume</a></li>
-    <li><a href="/webinars/">Webinars</a></li>
-    <li><a href="/aoc/" class="nav-aoc active">Architect of Calm</a></li>
-    <li><a href="/#with-me">Work With Me</a></li>
-  </ul>
-</nav>
-
-<!-- BOOK INTRO -->
-<section class="book-intro">
-  <div class="book-eyebrow">The Book, Coming 2028</div>
-  <h1>Architect <em>of</em> Calm</h1>
-  <div class="book-rule"></div>
-
-  <div class="book-columns">
-    <div class="book-col book-col--background">
-      <div class="book-col-label">Background</div>
-      <p>I was checking my phone 150 times a day while building a mindfulness app. The irony wasn't lost on me.</p>
-      <p>In 2020, I got kicked out of where I was living in LA. I bounced between cities trying to optimize my way to something that kept moving. One morning in Philadelphia, I woke up to birds chirping and actually heard them. First time in months.</p>
-      <p>I've spent my career studying broken systems. Turns out I was living inside one. Nobody handed me a blueprint. So I became the architect.</p>
-      <p>I'm Fee Wiley, and what started as a podcast became two years of the most honest conversations I've ever had. Doctors pulling doubles. Founders on the edge. Social workers carrying everyone else's weight while barely holding their own. Every one of them built something, quietly and imperfectly, in the margins of a life that wasn't slowing down.</p>
-      <p class="book-tagline"><strong>Architect of Calm is that book.</strong></p>
-    </div>
-
-    <div class="book-col book-col--why">
-      <div class="book-col-label">Why this book</div>
-      <p>We've been told calm is something you find. Nobody taught us it's something you build.</p>
-      <p>Thirty-five episodes. Conversations across healthcare, law enforcement, tech, education, and social work. Some listeners wrote in to say it was the first time they'd heard their own life described out loud. That's the gap nobody was filling. The people I interviewed weren't failing at wellness. The advice they'd been given was. That's what this book is built to fix.</p>
-      <p>The book is built in three parts. <strong>Foundation:</strong> understanding what you're actually working with. <strong>Integration:</strong> building calm inside a life that already exists. <strong>Transformation:</strong> learning to change the environments that broke you, not just survive them.</p>
-      <p>Every phase comes from real conversations. Not theory. Not research abstracts. People who did it inside actual lives. Most of us were never handed the tools. We were handed a destination and told to figure out the rest. This book is the rest.</p>
-    </div>
-  </div>
-</section>
-
-<!-- FUNDING -->
-<section class="progress-section" id="support">
-  <div class="progress-label">Funding Progress</div>
-  <div class="progress-bar"><div class="progress-fill"></div></div>
-  <div class="progress-stats">
-    <div>
-      <div class="stat-number">15%</div>
-      <div class="stat-label">Funded</div>
-    </div>
-    <div>
-      <div class="stat-number">14</div>
-      <div class="stat-label">Supporters</div>
-    </div>
-    <div>
-      <div class="stat-number">$720</div>
-      <div class="stat-label">Raised</div>
-    </div>
-  </div>
-</section>
-
-<!-- THE ASK -->
-<section class="ask-section">
-  <div class="ask-panel">
-    <div class="ask-eyebrow">Support the book</div>
-    <div class="ask-heading">The <em>ask</em></div>
-    <p class="ask-body">
-      The interviews are done. The stories are real. The book is written. What I need now is what turns a manuscript into something you can hold: an editor, a page designer, and the production to bring it to life.
-      <span class="ask-closer">If that's you, I need you here.</span>
-    </p>
-    <a href="#tiers" class="ask-cta">See tiers below</a>
-  </div>
-</section>
-
-<!-- TIERS ROW 1 -->
-<section class="tiers-section" id="tiers">
-  <div class="tiers-heading">Choose your support level</div>
-
-  <div class="tiers-grid">
-
-    <!-- T1: THE READER -->
-    <div class="tier">
-      <div class="tier-number">01</div>
-      <div class="tier-price">
-        <span class="tier-currency">$</span>
-        <span class="tier-amount">20</span>
-      </div>
-      <div class="tier-name">The Reader</div>
-      <div class="tier-desc">You believe this book should exist.</div>
-      <ul class="tier-perks">
-        <li>Digital copy at launch</li>
-        <li>Name in the acknowledgments</li>
-      </ul>
-      <a href="https://www.paypal.com/ncp/payment/QX69YL9FY8E94" class="tier-btn" target="_blank" rel="noopener noreferrer" data-tier-amount="20">Support: $20</a>
-    </div>
-
-    <!-- T2: THE SUPPORTER -->
-    <div class="tier featured">
-      <div class="tier-badge">Most popular</div>
-      <div class="tier-number">02</div>
-      <div class="tier-price">
-        <span class="tier-currency">$</span>
-        <span class="tier-amount">50</span>
-      </div>
-      <div class="tier-name">The Supporter</div>
-      <div class="tier-desc">You want the book and something to hold onto.</div>
-      <ul class="tier-perks">
-        <li>Everything in The Reader</li>
-        <li class="highlight">Branded journal, mailed to you</li>
-        <li>Named as a founding supporter</li>
-      </ul>
-      <a href="https://www.paypal.com/ncp/payment/QBKF5PWJPBTCA" class="tier-btn" target="_blank" rel="noopener noreferrer" data-tier-amount="50">Support: $50</a>
-    </div>
-
-    <!-- T3: THE ADVOCATE -->
-    <div class="tier">
-      <div class="tier-number">03</div>
-      <div class="tier-price">
-        <span class="tier-currency">$</span>
-        <span class="tier-amount">100</span>
-      </div>
-      <div class="tier-name">The Advocate</div>
-      <div class="tier-desc">You want the full kit and the public credit.</div>
-      <ul class="tier-perks">
-        <li>Everything in The Supporter</li>
-        <li class="highlight">Branded tote bag + hat</li>
-        <li class="highlight">Shoutout at book launch</li>
-        <li>Signed hardcover at launch</li>
-      </ul>
-      <a href="https://www.paypal.com/ncp/payment/H4YUKCU2RMXBG" class="tier-btn" target="_blank" rel="noopener noreferrer" data-tier-amount="100">Support: $100</a>
-    </div>
-
-  </div>
-
-  <!-- TIERS ROW 2 -->
-  <div class="tiers-grid-bottom">
-
-    <!-- T4: THE CONTRIBUTOR -->
-    <div class="tier">
-      <div class="tier-number">04</div>
-      <div class="tier-price">
-        <span class="tier-currency">$</span>
-        <span class="tier-amount">250</span>
-      </div>
-      <div class="tier-name">The Contributor</div>
-      <div class="tier-desc">You want in on how it gets made.</div>
-      <ul class="tier-perks">
-        <li>Everything in The Advocate</li>
-        <li class="highlight">Featured in one newsletter edition</li>
-        <li class="highlight">30-min call with Fee</li>
-        <li>First look at chapters pre-publication</li>
-        <li>Credit as a Research Contributor</li>
-      </ul>
-      <a href="https://www.paypal.com/ncp/payment/RM56VHQ58GL9N" class="tier-btn" target="_blank" rel="noopener noreferrer" data-tier-amount="250">Support: $250</a>
-    </div>
-
-    <!-- T5: THE GUEST -->
-    <div class="tier">
-      <div class="tier-number">05</div>
-      <div class="tier-price">
-        <span class="tier-currency">$</span>
-        <span class="tier-amount">750</span>
-      </div>
-      <div class="tier-name">The Guest</div>
-      <div class="tier-desc">Your story belongs in this conversation.</div>
-      <ul class="tier-perks">
-        <li>Everything in The Contributor</li>
-        <li class="highlight">Featured in 2 newsletter editions</li>
-        <li>Behind-the-scenes book notes archive</li>
-        <li>Scheduling within your availability</li>
-      </ul>
-      <a href="https://www.paypal.com/ncp/payment/7Y229VXGA7PRS" class="tier-btn" target="_blank" rel="noopener noreferrer" data-tier-amount="750">Support: $750</a>
-    </div>
-
-    <!-- T6: THE BLUEPRINT -->
-    <div class="tier headline">
-      <div class="tier-number">06</div>
-      <div class="tier-price">
-        <span class="tier-currency">$</span>
-        <span class="tier-amount">2,500</span>
-      </div>
-      <div class="tier-name">The Blueprint</div>
-      <div class="tier-desc">Fee flies to you. Personally. To say thank you over dinner.</div>
-      <ul class="tier-perks">
-        <li>Everything in The Guest</li>
-        <li class="highlight">Fee travels to your city for dinner, on her</li>
-        <li class="highlight">All branded gifts included</li>
-        <li>Permanent dedication in the book</li>
-        <li>You become part of the story</li>
-      </ul>
-      <a href="https://www.paypal.com/ncp/payment/J3TXDPMK2N3U6" class="tier-btn" target="_blank" rel="noopener noreferrer" data-tier-amount="2500">Support: $2,500</a>
-    </div>
-
-  </div>
-</section>
-
-<section class="thanks-section">
-  <p>Any level of support matters. Every tier helps, and so does sharing this page with someone who needs it.</p>
-  <p><strong>Thank you for believing in me and helping bring Architect of Calm to life.</strong></p>
-  <p class="thanks-sign">- Fee</p>
-</section>
-
-<footer>
-  <p>© 2026 Felisa "Fee" Wiley, Architect of Calm</p>
-  <p>Questions? <a href="mailto:felisawiley@gmail.com">felisawiley@gmail.com</a></p>
-</footer>
-
-<!--
-  PayPal Payment Links (Pay & Get Paid → Payment Links → create one per tier).
-  Paste each URL PayPal gives you below. Leave blank to use your business profile.
--->
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="wrap"><a class="home" href="/">Fee Wiley</a><nav class="topnav mono" aria-label="Main navigation"><a class="hidemobile" href="/resume/">Resume</a><a class="hidemobile" href="/webinars/">Webinars</a><a href="/aoc/" aria-current="page">Architect of Calm</a><a href="/#with-me">Work with me</a></nav></div></header>
+<main id="main">
+<section class="hero cover-hero" aria-labelledby="show-title">
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs><filter id="cover-duotone" color-interpolation-filters="sRGB"><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncR type="table" tableValues=".04 .13 .37 .62 .87 .98"/><feFuncG type="table" tableValues=".10 .23 .41 .63 .80 .94"/><feFuncB type="table" tableValues=".10 .22 .36 .55 .68 .82"/></feComponentTransfer></filter></defs></svg>
+<div class="wrap host-cover">
+<h1 id="show-title">Architect <em>of</em> Calm</h1>
+<div class="cover-scene"><div class="cover-copy"><p class="cover-kicker mono">The podcast</p><p class="cover-description">What does it cost you to be the one who handles everything? Felisa Wiley talks with the people who study stress and the people who live it, pairing the research with what actually works in real life.</p></div><div class="cover-arch"><img src="/assets/images/profile_pic.jpg" width="1856" height="2784" alt="Felisa Wiley smiling in a white top."></div></div>
+<p class="cover-caption"><span class="mono">Hosted by</span><strong>Felisa Wiley</strong></p>
+<div class="cover-footer"><div class="button-group" aria-label="Listen or watch"><a class="btn primary" href="https://open.spotify.com/show/7gPqBgYccM6GZb5tQmeY8F">Spotify</a><a class="btn" href="https://podcasts.apple.com/us/podcast/architect-of-calm/id1757421711">Apple Podcasts</a><a class="btn" href="https://www.youtube.com/playlist?list=PLogDGrFZp8TnffRK-cUolUDG3DVZ7xLrH">YouTube</a></div><a class="jump" href="#episodes">Browse episodes ↓</a></div>
+</div></section>
+<div class="paper">
+<section class="latest wrap" aria-labelledby="latest-heading"><div class="latest-grid">
+<img class="episode-art" id="latest-art" src="/assets/images/aoc-latest-episode.jpg" width="290" height="290" alt="Episode artwork">
+<div><p class="mono label">Latest from the show</p><h2 class="section-title" id="latest-heading">Latest episode</h2><p class="mono meta" id="latest-meta">Season 2 · Episode 8 · 37 min</p>
+<h3 class="episode-title" id="latest-title">Sleep Science: Body Clocks, Melatonin, and Trackers with Dr. Alen Juginović</h3><p class="summary" id="latest-summary">What does your sleep tracker actually know about how you slept? Sleep researcher and physician Dr. Alen Juginović explains why circadian rhythm matters, where wearables help, and what to know before taking melatonin.</p>
+<a class="btn listen" id="latest-listen" href="https://www.buzzsprout.com/2370230/episodes/19640832-sleep-science-body-clocks-melatonin-and-trackers-with-dr-alen-juginovic?t=0">Listen on Buzzsprout ↗</a>
+<a class="episode-link" id="latest-link" href="https://www.buzzsprout.com/2370230/episodes/19640832-sleep-science-body-clocks-melatonin-and-trackers-with-dr-alen-juginovic">Episode notes &amp; transcript →</a></div>
+</div></section>
+<section class="archive" id="episodes" aria-labelledby="archive-heading"><div class="wrap">
+<div class="archive-head"><div><p class="mono label">The listening archive</p><h2 class="section-title" id="archive-heading">All episodes</h2><p>Listen to both seasons. Season 2 is also on YouTube.</p></div></div>
+<div class="seasons" id="season-list"><details class="season" data-season="2" open><summary>Season 2</summary><ul class="episode-list"><li class="episode-row"><a href="https://www.buzzsprout.com/2370230/episodes/19640832-sleep-science-body-clocks-melatonin-and-trackers-with-dr-alen-juginovic"><span class="row-label">E08</span><span class="row-name">Sleep Science: Body Clocks, Melatonin, and Trackers with Dr. Alen Juginović</span><span class="row-end">37 min ↗</span></a></li><li class="episode-row"><a href="https://www.buzzsprout.com/2370230/episodes/19640551-workplace-burnout-and-the-open-tabs-in-your-head-with-mary-wendroff-petto"><span class="row-label">E07</span><span class="row-name">Workplace Burnout and the Open Tabs in Your Head with Mary (Wendroff) Petto</span><span class="row-end">58 min ↗</span></a></li><li class="episode-row"><a href="https://www.buzzsprout.com/2370230/episodes/19183650-what-ocd-feels-like-intrusive-thoughts-and-storytelling-with-maia-kinney-petrucha"><span class="row-label">E06</span><span class="row-name">What OCD Feels Like: Intrusive Thoughts and Storytelling with Maia Kinney-Petrucha</span><span class="row-end">38 min ↗</span></a></li><li class="episode-row"><a href="https://www.buzzsprout.com/2370230/episodes/19640639-how-the-brain-handles-stress-fasting-mindfulness-and-dr-ciro-visone"><span class="row-label">E05</span><span class="row-name">How the Brain Handles Stress: Fasting, Mindfulness, and Dr. Ciro Visone</span><span class="row-end">36 min ↗</span></a></li><li class="episode-row"><a href="https://www.buzzsprout.com/2370230/episodes/19182272-perfectionism-stress-and-everyday-mindfulness-with-dr-deb-glassman"><span class="row-label">E04</span><span class="row-name">Perfectionism, Stress, and Everyday Mindfulness with Dr. Deb Glassman</span><span class="row-end">34 min ↗</span></a></li><li class="episode-row"><a href="https://www.buzzsprout.com/2370230/episodes/19181858-communication-in-neurodiverse-relationships-with-lisa-marie-anzaldua"><span class="row-label">E03</span><span class="row-name">Communication in Neurodiverse Relationships with Lisa Marie Anzaldua</span><span class="row-end">40 min ↗</span></a></li><li class="episode-row"><a href="https://www.buzzsprout.com/2370230/episodes/19181791-movement-mental-health-and-showing-up-with-corey-williams"><span class="row-label">E02</span><span class="row-name">Movement, Mental Health, and Showing Up with Corey Williams</span><span class="row-end">40 min ↗</span></a></li><li class="episode-row"><a href="https://www.buzzsprout.com/2370230/episodes/19182269-work-stress-and-the-one-breath-reset-with-lauren-garner"><span class="row-label">E01</span><span class="row-name">Work Stress and the One-Breath Reset with Lauren Garner</span><span class="row-end">36 min ↗</span></a></li></ul></details>
+<details class="season" data-season="1"><summary>Season 1</summary><ul class="episode-list"><li class="episode-row"><a href="https://www.buzzsprout.com/2370230/episodes/15708905-mindfulness-in-law-enforcement-with-former-fbi-agent-suzanna-hasnay"><span class="row-label">E09</span><span class="row-name">Mindfulness in Law Enforcement with Former FBI Agent Suzanna Hasnay</span><span class="row-end">64 min ↗</span></a></li><li class="episode-row"><a href="https://www.buzzsprout.com/2370230/episodes/15646079-ikigai-career-purpose-and-burnout-prevention-with-ashna-patel"><span class="row-label">E08</span><span class="row-name">Ikigai, Career Purpose, and Burnout Prevention with Ashna Patel</span><span class="row-end">51 min ↗</span></a></li><li class="episode-row"><a href="https://www.buzzsprout.com/2370230/episodes/15639658-mental-health-care-after-covid-community-and-burnout-with-dr-gerri-k-connaught"><span class="row-label">E07</span><span class="row-name">Mental Health Care After COVID: Community and Burnout with Dr. Gerri K. Connaught</span><span class="row-end">52 min ↗</span></a></li><li class="episode-row"><a href="https://www.buzzsprout.com/2370230/episodes/15585593-burnout-in-healthcare-what-leaders-can-change-with-becky-wolfe"><span class="row-label">E06</span><span class="row-name">Burnout in Healthcare: What Leaders Can Change with Becky Wolfe</span><span class="row-end">37 min ↗</span></a></li><li class="episode-row"><a href="https://www.buzzsprout.com/2370230/episodes/15564569-yoga-meditation-and-unlearning-old-beliefs-with-natalie-valle"><span class="row-label">E05</span><span class="row-name">Yoga, Meditation, and Unlearning Old Beliefs with Natalie Valle</span><span class="row-end">50 min ↗</span></a></li><li class="episode-row"><a href="https://www.buzzsprout.com/2370230/episodes/15527730-workplace-stress-emotional-wellness-and-hr-with-tony-ware-ii"><span class="row-label">E04</span><span class="row-name">Workplace Stress, Emotional Wellness, and HR with Tony Ware II</span><span class="row-end">44 min ↗</span></a></li><li class="episode-row"><a href="https://www.buzzsprout.com/2370230/episodes/15374912-burnout-prevention-for-busy-professionals-with-daniela-wolfe"><span class="row-label">E03</span><span class="row-name">Burnout Prevention for Busy Professionals with Daniela Wolfe</span><span class="row-end">38 min ↗</span></a></li><li class="episode-row"><a href="https://www.buzzsprout.com/2370230/episodes/15373174-life-after-a-layoff-rebuilding-your-career-with-alicia-sebastien"><span class="row-label">E02</span><span class="row-name">Life After a Layoff: Rebuilding Your Career with Alicia Sebastien</span><span class="row-end">33 min ↗</span></a></li><li class="episode-row"><a href="https://www.buzzsprout.com/2370230/episodes/15348448-workplace-burnout-what-employers-can-change-with-julian-cohen-serrins"><span class="row-label">E01</span><span class="row-name">Workplace Burnout: What Employers Can Change with Julian Cohen-Serrins</span><span class="row-end">72 min ↗</span></a></li><li class="episode-row"><a href="https://www.buzzsprout.com/2370230/episodes/15227698-welcome-to-pausepoint-the-podcast"><span class="row-label">Trailer</span><span class="row-name">Welcome to PausePoint: The Podcast!</span><span class="row-end">1 min ↗</span></a></li></ul></details></div>
+</div></section></div>
+<section class="host" aria-labelledby="host-heading"><div class="wrap host-grid"><img src="/assets/images/profile_pic.jpg" width="150" height="150" loading="lazy" alt="Felisa Wiley"><div class="host-content">
+<div class="host-name"><p class="mono label">Meet your host</p><h2 id="host-heading">Felisa "Fee" Wiley</h2></div>
+<div class="host-story"><p>Felisa Wiley has always loved people and wanted to know what makes them tick. Her experiences with anxiety, neurodivergence, and trauma made her wonder: what was happening in her own brain? She started learning how the brain works. Meditation, yoga, and journaling helped her slow down, pay attention to what she felt in her body, and learn to let go.</p>
+<p>Felisa thinks of herself as more spiritual than religious, but it was her spirituality that drew her to the history of religion. It also got her thinking about what it means to trust in the power of the universe. For her, living as though we're all one means being grateful for what she has and giving what she can.</p>
+<p>In another lifetime, she would've studied neuroscience and psychology in college. In this one, she gets to keep asking questions on Architect of Calm and in her <a href="https://felisawiley.substack.com/">sociotechnological essays</a>.</p>
+<a href="/">More about Fee</a></div>
+</div></div></section>
+</main>
+<footer class="footer"><div class="wrap"><div class="footer-top"><div><strong>Architect of Calm</strong><span class="by">with Felisa Wiley</span></div><nav class="footer-links mono" aria-label="Podcast links"><a href="https://open.spotify.com/show/7gPqBgYccM6GZb5tQmeY8F">Spotify</a><a href="https://podcasts.apple.com/us/podcast/architect-of-calm/id1757421711">Apple Podcasts</a><a href="https://www.linkedin.com/company/architectofcalm">AoC LinkedIn</a></nav></div>
+<div class="footer-bottom"><span>Research and real life, in conversation.</span><a href="/aoc/book/">Book &amp; supporter information →</a></div></div></footer>
 <script>
-(function () {
-  var PAYMENT_LINKS = {
-    '20': 'https://www.paypal.com/ncp/payment/QX69YL9FY8E94',
-    '50': 'https://www.paypal.com/ncp/payment/QBKF5PWJPBTCA',
-    '100': 'https://www.paypal.com/ncp/payment/H4YUKCU2RMXBG',
-    '250': 'https://www.paypal.com/ncp/payment/RM56VHQ58GL9N',
-    '750': 'https://www.paypal.com/ncp/payment/7Y229VXGA7PRS',
-    '2500': 'https://www.paypal.com/ncp/payment/J3TXDPMK2N3U6'
+(() => {
+  // The advertised feed redirects here; fetching the final URL avoids a cross-origin redirect.
+  const feed = 'https://rss.buzzsprout.com/2370230.rss';
+  const itunes = 'http://www.itunes.com/dtds/podcast-1.0.dtd';
+  const text = (item, name) => item.getElementsByTagNameNS(itunes, name)[0]?.textContent.trim() || '';
+  const put = (id, value) => { document.getElementById(id).textContent = value; };
+  const safeUrl = (raw, hosts, pattern) => {
+    try {
+      const u = new URL(raw);
+      if (u.protocol === 'https:' && hosts.includes(u.hostname) && !u.username && !u.password && !u.port && pattern.test(u.pathname)) return u;
+    } catch {}
+    return null;
   };
-  var fallback = 'https://www.paypal.biz/felisawiley1';
-  document.querySelectorAll('.tier-btn[data-tier-amount]').forEach(function (btn) {
-    var key = btn.getAttribute('data-tier-amount');
-    if (PAYMENT_LINKS[key]) btn.href = PAYMENT_LINKS[key];
-    else btn.href = fallback;
-  });
+  const episode = (item) => {
+    const audio = safeUrl(item.querySelector('enclosure')?.getAttribute('url'), ['www.buzzsprout.com', 'buzzsprout.com'], /^\/2370230\/episodes\/\d+-[\w-]+\.mp3$/);
+    const title = item.querySelector('title')?.textContent.trim();
+    if (!audio || !title) return null;
+    const url = new URL(audio.pathname.replace(/\.mp3$/, ''), 'https://www.buzzsprout.com');
+    const art = safeUrl(item.getElementsByTagNameNS(itunes, 'image')[0]?.getAttribute('href'), ['storage.buzzsprout.com', 'www.buzzsprout.com', 'assets.buzzsprout.com'], /^\/[a-zA-Z\d_./-]+$/);
+    const summary = text(item, 'summary').replace(/\s+/g, ' ').trim();
+    const duration = text(item, 'duration');
+    const sec = /^\d+(?::\d{2}){0,2}$/.test(duration) ? duration.split(':').reduce((total, n) => total * 60 + Number(n), 0) : 0;
+    return { title, audio: audio.href, url: url.href, art: art?.href, summary, minutes: Math.floor(sec / 60), season: Number(text(item, 'season')) || 0, number: Number(text(item, 'episode')) || 0, type: text(item, 'episodeType'), time: Date.parse(item.querySelector('pubDate')?.textContent) || 0 };
+  };
+  const span = (name, value) => { const el = document.createElement('span'); el.className = name; el.textContent = value; return el; };
+  const renderArchive = (episodes) => {
+    const container = document.getElementById('season-list');
+    const old = [...container.querySelectorAll('details')];
+    const open = new Map(old.map((d) => [Number(d.dataset.season), d.open]));
+    const seasons = [...new Set(episodes.map((e) => e.season))].sort((a,b) => b-a);
+    const sections = seasons.map((season, idx) => {
+      const details = document.createElement('details'); details.className = 'season'; details.dataset.season = season; details.open = open.get(season) ?? idx === 0;
+      const summary = document.createElement('summary'); summary.textContent = season ? `Season ${season}` : 'More episodes';
+      const list = document.createElement('ul'); list.className = 'episode-list';
+      for (const e of episodes.filter((item) => item.season === season)) {
+        const row = document.createElement('li'); row.className = 'episode-row';
+        const link = document.createElement('a'); link.href = e.url;
+        const label = e.type === 'trailer' ? 'Trailer' : (e.number ? `E${String(e.number).padStart(2,'0')}` : '');
+        link.append(span('row-label', label), span('row-name', e.title), span('row-end', e.minutes ? `${e.minutes} min ↗` : '↗'));
+        row.append(link); list.append(row);
+      }
+      details.append(summary, list); return details;
+    });
+    if (!container.contains(document.activeElement)) container.replaceChildren(...sections);
+  };
+  const renderLatest = (e) => {
+    const link = document.getElementById('latest-link');
+    if (link.href === e.url) return;
+    put('latest-title', e.title);
+    put('latest-meta', [e.season && `Season ${e.season}`, e.number && `Episode ${e.number}`, e.minutes && `${e.minutes} min`].filter(Boolean).join(' · '));
+    const summary = e.summary.length > 300 ? e.summary.slice(0, 298).replace(/\s+\S*$/, '') + '…' : e.summary;
+    put('latest-summary', summary);
+    document.getElementById('latest-listen').href = e.url + '?t=0';
+    const img = document.getElementById('latest-art');
+    img.src = e.art || '/assets/images/aoc-show-detail.jpg';
+    img.alt = `Artwork for ${e.title}`;
+    link.href = e.url;
+    link.textContent = 'Episode notes →';
+  };
+  fetch(feed, { credentials:'omit', signal: AbortSignal.timeout(6500) }).then((r) => {
+    if (!r.ok) throw new Error('Feed unavailable');
+    return r.text();
+  }).then((raw) => {
+    const rss = new DOMParser().parseFromString(raw, 'application/xml');
+    const entries = [...rss.querySelectorAll('channel > item')].map(episode).filter(Boolean).sort((a,b) => b.time-a.time);
+    const latest = entries.find((e) => e.type !== 'trailer');
+    if (!latest) return;
+    renderArchive(entries);
+    renderLatest(latest);
+  }).catch(() => { /* The built-in archive and links still work without RSS. */ });
 })();
 </script>
-
 </body>
 </html>
