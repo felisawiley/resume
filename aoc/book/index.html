@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-91Y5TKY8RS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-91Y5TKY8RS');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support Architect of Calm | Felisa &quot;Fee&quot; Wiley</title>
+<meta name="description" content="Help bring Architect of Calm from manuscript to print. Support editor, design, and production for Felisa &quot;Fee&quot; Wiley's book built from real conversations about calm.">
+<meta property="og:site_name" content="Felisa &quot;Fee&quot; Wiley">
+<meta property="og:title" content="Support Architect of Calm | Felisa &quot;Fee&quot; Wiley">
+<meta property="og:description" content="Support Felisa &quot;Fee&quot; Wiley's book Architect of Calm. Funds editor, design, and production to bring it to print.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://feewiley.co/aoc/book/">
+<meta property="og:image" content="https://feewiley.co/assets/images/profile_pic.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Support Architect of Calm | Felisa &quot;Fee&quot; Wiley">
+<meta name="twitter:description" content="Support Felisa &quot;Fee&quot; Wiley's book Architect of Calm: editor, design, and production.">
+<meta name="twitter:image" content="https://feewiley.co/assets/images/profile_pic.jpg">
+<link rel="canonical" href="https://feewiley.co/aoc/book/">
+<link rel="icon" href="/assets/images/favicon.ico" type="image/x-icon">
+<link rel="icon" href="/assets/images/favicon-32x32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/images/favicon-16x16.png" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600&family=DM+Mono:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --teal-deep:  #1e3d40;
+  --teal-dark:  #162e30;
+  --teal-mid:   #2a5254;
+  --teal-muted: #a8c4c0;
+  --amber:      #e8b84b;
+  --amber-dim:  #c49a30;
+  --off-white:  #f0ebe0;
+  --off-dim:    #c8c2b2;
+  --ink:        #0e1e1f;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--teal-deep);
+  color: var(--off-white);
+  font-family: 'EB Garamond', serif;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.72' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ── NAV ── */
+nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  padding: 28px 56px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(to bottom, rgba(14,30,31,0.95) 0%, transparent 100%);
+}
+
+.nav-name {
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--off-white);
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+  align-items: center;
+}
+
+.nav-links a {
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--teal-muted);
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active { color: var(--amber); }
+
+.nav-links a.nav-aoc {
+  color: var(--amber);
+}
+
+.nav-links a.nav-aoc:hover { color: var(--teal-muted); }
+
+/* ── BOOK INTRO (two columns) ── */
+.book-intro {
+  position: relative;
+  z-index: 1;
+  padding: 140px 56px 72px;
+  animation: fadeUp 0.7s ease both;
+}
+
+.book-eyebrow {
+  font-family: 'DM Mono', monospace;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--amber);
+  opacity: 0.8;
+  margin-bottom: 24px;
+}
+
+.book-intro h1 {
+  font-size: clamp(48px, 7vw, 80px);
+  font-weight: 800;
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+  margin-bottom: 28px;
+}
+
+.book-intro h1 em {
+  font-weight: 400;
+  font-style: italic;
+  color: var(--amber);
+}
+
+.book-rule {
+  width: 40px;
+  height: 1px;
+  background: var(--amber);
+  opacity: 0.5;
+  margin-bottom: 40px;
+}
+
+.book-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(40px, 6vw, 80px);
+  align-items: stretch;
+}
+
+.book-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.book-col-label {
+  font-family: 'DM Mono', monospace;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--amber);
+  opacity: 0.8;
+  margin-bottom: 24px;
+}
+
+.book-col p {
+  font-size: 19px;
+  line-height: 1.75;
+  color: var(--teal-muted);
+  margin: 0 0 1.25em;
+}
+.book-col p:last-child { margin-bottom: 0; }
+.book-col p strong { color: var(--off-white); font-weight: 500; }
+
+.book-tagline {
+  margin-top: auto;
+  padding-top: 1.75em;
+}
+
+/* ── PROGRESS ── */
+.progress-section {
+  display: none;
+  position: relative;
+  z-index: 1;
+  padding: 64px 56px 48px;
+  max-width: 52rem;
+  margin: 0 auto;
+  text-align: center;
+  border-top: 1px solid rgba(168, 196, 192, 0.1);
+  animation: fadeUp 0.7s 0.1s ease both;
+}
+
+.progress-section .progress-label {
+  color: var(--amber);
+  opacity: 0.85;
+}
+
+.progress-label {
+  font-family: 'DM Mono', monospace;
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--teal-muted);
+  margin-bottom: 12px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 3px;
+  background: rgba(168,196,192,0.15);
+  border-radius: 2px;
+  margin-bottom: 14px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 15%;
+  background: var(--amber);
+  border-radius: 2px;
+}
+
+.progress-stats {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 48px;
+}
+
+.stat-number {
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--off-white);
+  line-height: 1;
+}
+
+.stat-label {
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--teal-muted);
+  margin-top: 3px;
+}
+
+/* ── TIERS ── */
+.tiers-section {
+  position: relative;
+  z-index: 1;
+  padding: 56px 56px 100px;
+}
+
+.tiers-heading {
+  font-family: 'DM Mono', monospace;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--amber);
+  opacity: 0.85;
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.tiers-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+}
+
+/* bottom row: 3 tiers centered */
+.tiers-grid-bottom {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+  margin-top: 2px;
+}
+
+.tier {
+  background: var(--teal-dark);
+  padding: 32px 28px 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  border: 1px solid transparent;
+  transition: background 0.2s, border-color 0.2s;
+  position: relative;
+  --tier-text: var(--teal-muted);
+  --tier-btn-text: var(--teal-muted);
+  --tier-btn-border: rgba(168, 196, 192, 0.35);
+}
+
+.tiers-grid .tier:nth-child(odd),
+.tiers-grid-bottom .tier:nth-child(even) {
+  --tier-text: var(--off-white);
+  --tier-btn-text: var(--off-white);
+  --tier-btn-border: rgba(240, 235, 224, 0.35);
+}
+
+.tiers-grid .tier:nth-child(even),
+.tiers-grid-bottom .tier:nth-child(odd) {
+  --tier-text: var(--teal-muted);
+  --tier-btn-text: var(--teal-muted);
+  --tier-btn-border: rgba(168, 196, 192, 0.35);
+}
+
+.tier:hover,
+.tier.featured:hover,
+.tier.headline:hover {
+  background: var(--teal-mid);
+  border-color: rgba(232, 184, 75, 0.12);
+}
+
+.tier.featured {
+  background: rgba(232,184,75,0.07);
+  border: 1px solid rgba(232,184,75,0.28);
+}
+
+.tier.headline {
+  background: rgba(232,184,75,0.04);
+  border: 1px solid rgba(232,184,75,0.15);
+  grid-column: span 1;
+}
+
+.tier-badge {
+  display: inline-block;
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  background: var(--amber);
+  padding: 5px 10px;
+  align-self: flex-start;
+  margin-bottom: -4px;
+}
+
+.tier-number {
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  color: var(--amber);
+  opacity: 0.5;
+}
+
+.tier-price {
+  display: flex;
+  align-items: baseline;
+  gap: 3px;
+  line-height: 1;
+}
+
+.tier-currency {
+  font-family: 'DM Mono', monospace;
+  font-size: 13px;
+  color: var(--tier-text);
+  align-self: flex-start;
+  margin-top: 6px;
+}
+
+.tier-amount {
+  font-size: 44px;
+  font-weight: 800;
+  color: var(--tier-text);
+  line-height: 1;
+}
+
+.tier-name {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--tier-text);
+  line-height: 1.1;
+}
+
+.tier-desc {
+  font-size: 17px;
+  color: var(--tier-text);
+  line-height: 1.55;
+  font-style: italic;
+}
+
+.tier-perks {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.tier-perks li {
+  font-family: 'DM Mono', monospace;
+  font-size: 13px;
+  letter-spacing: 0.03em;
+  color: var(--tier-text);
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  line-height: 1.5;
+}
+
+.tier-perks li::before {
+  content: '-';
+  color: var(--amber);
+  opacity: 0.65;
+  flex-shrink: 0;
+}
+
+.tier-btn {
+  display: block;
+  padding: 13px 20px;
+  border: 1px solid var(--tier-btn-border);
+  background: transparent;
+  color: var(--tier-btn-text);
+  font-family: 'DM Mono', monospace;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-top: auto;
+}
+
+.tier-btn:hover {
+  background: var(--amber);
+  border-color: var(--amber);
+  color: var(--ink);
+}
+
+.tier.featured .tier-btn,
+.tier.headline .tier-btn {
+  background: var(--amber);
+  border-color: var(--amber);
+  color: var(--ink);
+}
+
+.tier.featured .tier-btn:hover,
+.tier.headline .tier-btn:hover {
+  background: var(--amber-dim);
+  border-color: var(--amber-dim);
+}
+
+/* ── THE ASK ── */
+.ask-section {
+  position: relative;
+  z-index: 1;
+  padding: 64px 56px 72px;
+  max-width: 52rem;
+  margin-left: auto;
+  margin-right: auto;
+  border-top: 1px solid rgba(168, 196, 192, 0.1);
+  animation: fadeUp 0.7s 0.15s ease both;
+}
+
+.ask-panel {
+  text-align: center;
+  padding: clamp(40px, 6vw, 56px) clamp(28px, 5vw, 48px);
+  background: rgba(232, 184, 75, 0.06);
+  border: 1px solid rgba(232, 184, 75, 0.22);
+}
+
+.ask-eyebrow {
+  font-family: 'DM Mono', monospace;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--amber);
+  opacity: 0.9;
+  margin-bottom: 24px;
+}
+
+.ask-heading {
+  font-size: clamp(34px, 5vw, 48px);
+  font-weight: 800;
+  color: var(--off-white);
+  margin-bottom: 28px;
+  line-height: 1.15;
+}
+
+.ask-heading em { font-style: italic; color: var(--amber); }
+
+.ask-body {
+  font-size: clamp(18px, 2.2vw, 21px);
+  line-height: 1.8;
+  color: var(--teal-muted);
+  max-width: 36rem;
+  margin: 0 auto;
+}
+
+.ask-closer {
+  display: block;
+  margin-top: 1.75em;
+  font-size: clamp(22px, 3.2vw, 28px);
+  font-weight: 600;
+  font-style: italic;
+  color: var(--amber);
+  line-height: 1.35;
+}
+
+.ask-cta {
+  display: inline-block;
+  margin-top: 1.75em;
+  font-family: 'DM Mono', monospace;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--off-white);
+  text-decoration: none;
+  border: 1px solid rgba(168, 196, 192, 0.35);
+  padding: 12px 22px;
+  transition: color 0.2s, border-color 0.2s, background 0.2s;
+}
+.ask-cta:hover {
+  color: var(--ink);
+  background: var(--amber);
+  border-color: var(--amber);
+}
+
+/* ── THANKS ── */
+.thanks-section {
+  position: relative;
+  z-index: 1;
+  padding: 56px 56px 80px;
+  max-width: 42rem;
+  margin: 0 auto;
+  text-align: center;
+  border-top: 1px solid rgba(168, 196, 192, 0.1);
+}
+
+.thanks-section p {
+  font-size: 19px;
+  line-height: 1.75;
+  color: var(--teal-muted);
+  margin-bottom: 1.25em;
+}
+.thanks-section p:last-child { margin-bottom: 0; }
+.thanks-section strong { color: var(--off-white); font-weight: 500; }
+
+.thanks-sign {
+  margin-top: 1.5em;
+  font-size: 21px;
+  font-style: italic;
+  color: var(--amber);
+}
+
+/* ── FOOTER ── */
+footer {
+  position: relative;
+  z-index: 1;
+  padding: 32px 56px;
+  border-top: 1px solid rgba(168,196,192,0.2);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+footer p {
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--teal-muted);
+}
+
+footer a {
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--off-white);
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+footer a:hover { color: var(--amber); }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 768px) {
+  nav { padding: 20px 24px; }
+  .nav-links { gap: 20px; flex-wrap: wrap; justify-content: flex-end; }
+  .book-intro, .ask-section, .progress-section, .tiers-section, .thanks-section { padding-left: 28px; padding-right: 28px; }
+  .book-columns { grid-template-columns: 1fr; gap: 48px; }
+  .tiers-grid, .tiers-grid-bottom { grid-template-columns: 1fr; }
+  footer { padding: 24px 28px; flex-direction: column; gap: 8px; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="/" class="nav-name">Fee Wiley</a>
+  <ul class="nav-links">
+    <li><a href="/resume/">Resume</a></li>
+    <li><a href="/webinars/">Webinars</a></li>
+    <li><a href="/aoc/" class="nav-aoc active">Architect of Calm</a></li>
+    <li><a href="/#with-me">Work With Me</a></li>
+  </ul>
+</nav>
+
+<!-- BOOK INTRO -->
+<section class="book-intro">
+  <div class="book-eyebrow">The Book, Coming 2028</div>
+  <h1>Architect <em>of</em> Calm</h1>
+  <div class="book-rule"></div>
+
+  <div class="book-columns">
+    <div class="book-col book-col--background">
+      <div class="book-col-label">Background</div>
+      <p>I was checking my phone 150 times a day while building a mindfulness app. The irony wasn't lost on me.</p>
+      <p>In 2020, I got kicked out of where I was living in LA. I bounced between cities trying to optimize my way to something that kept moving. One morning in Philadelphia, I woke up to birds chirping and actually heard them. First time in months.</p>
+      <p>I've spent my career studying broken systems. Turns out I was living inside one. Nobody handed me a blueprint. So I became the architect.</p>
+      <p>I'm Fee Wiley, and what started as a podcast became two years of the most honest conversations I've ever had. Doctors pulling doubles. Founders on the edge. Social workers carrying everyone else's weight while barely holding their own. Every one of them built something, quietly and imperfectly, in the margins of a life that wasn't slowing down.</p>
+      <p class="book-tagline"><strong>Architect of Calm is that book.</strong></p>
+    </div>
+
+    <div class="book-col book-col--why">
+      <div class="book-col-label">Why this book</div>
+      <p>We've been told calm is something you find. Nobody taught us it's something you build.</p>
+      <p>Thirty-five episodes. Conversations across healthcare, law enforcement, tech, education, and social work. Some listeners wrote in to say it was the first time they'd heard their own life described out loud. That's the gap nobody was filling. The people I interviewed weren't failing at wellness. The advice they'd been given was. That's what this book is built to fix.</p>
+      <p>The book is built in three parts. <strong>Foundation:</strong> understanding what you're actually working with. <strong>Integration:</strong> building calm inside a life that already exists. <strong>Transformation:</strong> learning to change the environments that broke you, not just survive them.</p>
+      <p>Every phase comes from real conversations. Not theory. Not research abstracts. People who did it inside actual lives. Most of us were never handed the tools. We were handed a destination and told to figure out the rest. This book is the rest.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FUNDING -->
+<section class="progress-section" id="support">
+  <div class="progress-label">Funding Progress</div>
+  <div class="progress-bar"><div class="progress-fill"></div></div>
+  <div class="progress-stats">
+    <div>
+      <div class="stat-number">15%</div>
+      <div class="stat-label">Funded</div>
+    </div>
+    <div>
+      <div class="stat-number">14</div>
+      <div class="stat-label">Supporters</div>
+    </div>
+    <div>
+      <div class="stat-number">$720</div>
+      <div class="stat-label">Raised</div>
+    </div>
+  </div>
+</section>
+
+<!-- THE ASK -->
+<section class="ask-section">
+  <div class="ask-panel">
+    <div class="ask-eyebrow">Support the book</div>
+    <div class="ask-heading">The <em>ask</em></div>
+    <p class="ask-body">
+      The interviews are done. The stories are real. The book is written. What I need now is what turns a manuscript into something you can hold: an editor, a page designer, and the production to bring it to life.
+      <span class="ask-closer">If that's you, I need you here.</span>
+    </p>
+    <a href="#tiers" class="ask-cta">See tiers below</a>
+  </div>
+</section>
+
+<!-- TIERS ROW 1 -->
+<section class="tiers-section" id="tiers">
+  <div class="tiers-heading">Choose your support level</div>
+
+  <div class="tiers-grid">
+
+    <!-- T1: THE READER -->
+    <div class="tier">
+      <div class="tier-number">01</div>
+      <div class="tier-price">
+        <span class="tier-currency">$</span>
+        <span class="tier-amount">20</span>
+      </div>
+      <div class="tier-name">The Reader</div>
+      <div class="tier-desc">You believe this book should exist.</div>
+      <ul class="tier-perks">
+        <li>Digital copy at launch</li>
+        <li>Name in the acknowledgments</li>
+      </ul>
+      <a href="https://www.paypal.com/ncp/payment/QX69YL9FY8E94" class="tier-btn" target="_blank" rel="noopener noreferrer" data-tier-amount="20">Support: $20</a>
+    </div>
+
+    <!-- T2: THE SUPPORTER -->
+    <div class="tier featured">
+      <div class="tier-badge">Most popular</div>
+      <div class="tier-number">02</div>
+      <div class="tier-price">
+        <span class="tier-currency">$</span>
+        <span class="tier-amount">50</span>
+      </div>
+      <div class="tier-name">The Supporter</div>
+      <div class="tier-desc">You want the book and something to hold onto.</div>
+      <ul class="tier-perks">
+        <li>Everything in The Reader</li>
+        <li class="highlight">Branded journal, mailed to you</li>
+        <li>Named as a founding supporter</li>
+      </ul>
+      <a href="https://www.paypal.com/ncp/payment/QBKF5PWJPBTCA" class="tier-btn" target="_blank" rel="noopener noreferrer" data-tier-amount="50">Support: $50</a>
+    </div>
+
+    <!-- T3: THE ADVOCATE -->
+    <div class="tier">
+      <div class="tier-number">03</div>
+      <div class="tier-price">
+        <span class="tier-currency">$</span>
+        <span class="tier-amount">100</span>
+      </div>
+      <div class="tier-name">The Advocate</div>
+      <div class="tier-desc">You want the full kit and the public credit.</div>
+      <ul class="tier-perks">
+        <li>Everything in The Supporter</li>
+        <li class="highlight">Branded tote bag + hat</li>
+        <li class="highlight">Shoutout at book launch</li>
+        <li>Signed hardcover at launch</li>
+      </ul>
+      <a href="https://www.paypal.com/ncp/payment/H4YUKCU2RMXBG" class="tier-btn" target="_blank" rel="noopener noreferrer" data-tier-amount="100">Support: $100</a>
+    </div>
+
+  </div>
+
+  <!-- TIERS ROW 2 -->
+  <div class="tiers-grid-bottom">
+
+    <!-- T4: THE CONTRIBUTOR -->
+    <div class="tier">
+      <div class="tier-number">04</div>
+      <div class="tier-price">
+        <span class="tier-currency">$</span>
+        <span class="tier-amount">250</span>
+      </div>
+      <div class="tier-name">The Contributor</div>
+      <div class="tier-desc">You want in on how it gets made.</div>
+      <ul class="tier-perks">
+        <li>Everything in The Advocate</li>
+        <li class="highlight">Featured in one newsletter edition</li>
+        <li class="highlight">30-min call with Fee</li>
+        <li>First look at chapters pre-publication</li>
+        <li>Credit as a Research Contributor</li>
+      </ul>
+      <a href="https://www.paypal.com/ncp/payment/RM56VHQ58GL9N" class="tier-btn" target="_blank" rel="noopener noreferrer" data-tier-amount="250">Support: $250</a>
+    </div>
+
+    <!-- T5: THE GUEST -->
+    <div class="tier">
+      <div class="tier-number">05</div>
+      <div class="tier-price">
+        <span class="tier-currency">$</span>
+        <span class="tier-amount">750</span>
+      </div>
+      <div class="tier-name">The Guest</div>
+      <div class="tier-desc">Your story belongs in this conversation.</div>
+      <ul class="tier-perks">
+        <li>Everything in The Contributor</li>
+        <li class="highlight">Featured in 2 newsletter editions</li>
+        <li>Behind-the-scenes book notes archive</li>
+        <li>Scheduling within your availability</li>
+      </ul>
+      <a href="https://www.paypal.com/ncp/payment/7Y229VXGA7PRS" class="tier-btn" target="_blank" rel="noopener noreferrer" data-tier-amount="750">Support: $750</a>
+    </div>
+
+    <!-- T6: THE BLUEPRINT -->
+    <div class="tier headline">
+      <div class="tier-number">06</div>
+      <div class="tier-price">
+        <span class="tier-currency">$</span>
+        <span class="tier-amount">2,500</span>
+      </div>
+      <div class="tier-name">The Blueprint</div>
+      <div class="tier-desc">Fee flies to you. Personally. To say thank you over dinner.</div>
+      <ul class="tier-perks">
+        <li>Everything in The Guest</li>
+        <li class="highlight">Fee travels to your city for dinner, on her</li>
+        <li class="highlight">All branded gifts included</li>
+        <li>Permanent dedication in the book</li>
+        <li>You become part of the story</li>
+      </ul>
+      <a href="https://www.paypal.com/ncp/payment/J3TXDPMK2N3U6" class="tier-btn" target="_blank" rel="noopener noreferrer" data-tier-amount="2500">Support: $2,500</a>
+    </div>
+
+  </div>
+</section>
+
+<section class="thanks-section">
+  <p>Any level of support matters. Every tier helps, and so does sharing this page with someone who needs it.</p>
+  <p><strong>Thank you for believing in me and helping bring Architect of Calm to life.</strong></p>
+  <p class="thanks-sign">- Fee</p>
+</section>
+
+<footer>
+  <p>© 2026 Felisa "Fee" Wiley, Architect of Calm</p>
+  <p>Questions? <a href="mailto:felisawiley@gmail.com">felisawiley@gmail.com</a></p>
+</footer>
+
+<!--
+  PayPal Payment Links (Pay & Get Paid → Payment Links → create one per tier).
+  Paste each URL PayPal gives you below. Leave blank to use your business profile.
+-->
+<script>
+(function () {
+  var PAYMENT_LINKS = {
+    '20': 'https://www.paypal.com/ncp/payment/QX69YL9FY8E94',
+    '50': 'https://www.paypal.com/ncp/payment/QBKF5PWJPBTCA',
+    '100': 'https://www.paypal.com/ncp/payment/H4YUKCU2RMXBG',
+    '250': 'https://www.paypal.com/ncp/payment/RM56VHQ58GL9N',
+    '750': 'https://www.paypal.com/ncp/payment/7Y229VXGA7PRS',
+    '2500': 'https://www.paypal.com/ncp/payment/J3TXDPMK2N3U6'
+  };
+  var fallback = 'https://www.paypal.biz/felisawiley1';
+  document.querySelectorAll('.tier-btn[data-tier-amount]').forEach(function (btn) {
+    var key = btn.getAttribute('data-tier-amount');
+    if (PAYMENT_LINKS[key]) btn.href = PAYMENT_LINKS[key];
+    else btn.href = fallback;
+  });
+})();
+</script>
+
+</body>
+</html>
