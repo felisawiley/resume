@@ -83,11 +83,16 @@ body{font-size:18px;line-height:1.6}
 .header .home{font:500 .72rem/1.4 var(--sans);letter-spacing:.13em}
 @media(max-width:760px){.header .home{font-size:.61rem;white-space:normal}.header .topnav{flex-wrap:nowrap;gap:8px;text-align:right}}
 @media(max-width:760px){.header .home{font-size:9px;letter-spacing:.06em;white-space:nowrap;flex:none}}
+.header .wrap{width:auto;margin-left:calc(max(32px,(100% - 1280px)/2) + clamp(12px,2vw,24px) + 1px);margin-right:max(40px,calc((100% - 1140px)/2))}
+@media(max-width:760px){.header .wrap{margin-left:22px;margin-right:19px}}
+.header .home,.header .topnav{font-size:11px;letter-spacing:.16em}
+.header .topnav{font-weight:600;gap:32px}
+@media(max-width:760px){.header .wrap{gap:12px;min-height:86px}.header .home{font-size:9px;letter-spacing:.06em}.header .topnav{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:6px 10px;text-align:right}.header .topnav a{display:block;min-height:0;line-height:1.25}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="header"><div class="wrap"><a class="home" href="/">FELISA “FEE” WILEY</a><nav class="topnav mono" aria-label="Main navigation"><a class="hidemobile" href="/resume/">Resume</a><a class="hidemobile" href="/webinars/">Webinars</a><a href="/aoc/" aria-current="page">Architect of Calm</a><a href="/#with-me">Work with me</a></nav></div></header>
+<header class="header"><div class="wrap"><a class="home" href="/">FELISA “FEE” WILEY</a><nav class="topnav mono" aria-label="Main navigation"><a href="/resume/">Resume</a><a href="/webinars/">Webinars</a><a href="/aoc/" aria-current="page">Architect of Calm</a><a href="/#with-me">Work With Me</a></nav></div></header>
 <main id="main">
 <section class="hero cover-hero" aria-labelledby="show-title">
 <svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs><filter id="cover-duotone" color-interpolation-filters="sRGB"><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncR type="table" tableValues=".04 .13 .37 .62 .87 .98"/><feFuncG type="table" tableValues=".10 .23 .41 .63 .80 .94"/><feFuncB type="table" tableValues=".10 .22 .36 .55 .68 .82"/></feComponentTransfer></filter></defs></svg>
