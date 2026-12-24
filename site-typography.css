@@ -192,3 +192,20 @@ button.print-btn,
 }
 .tier-btn { width: 100%; }
 @media print { button.print-btn { display: none; } }
+
+/* On the two-column homepage, let the text and actions set the hero height. */
+@media screen and (min-width: 769px) {
+  .container > .hero-grid > .hero-right {
+    position: relative;
+    align-self: stretch;
+    min-height: 0;
+  }
+  .container > .hero-grid .hero-photo {
+    position: absolute;
+    inset: auto 0 0 auto;
+    width: auto;
+    max-width: 100%;
+    height: min(100%, calc(320px * 4 / 3));
+    max-height: 100%;
+  }
+}
