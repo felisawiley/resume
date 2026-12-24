@@ -209,3 +209,9 @@ button.print-btn,
     max-height: 100%;
   }
 }
+
+/* Keep the homepage's three NOW rows close without crowding wrapped lines. */
+@media screen {
+  #now .now-list { row-gap: 8px; }
+  #now .now-list li { line-height: 1.35; }
+}
