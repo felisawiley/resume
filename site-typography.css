@@ -56,3 +56,81 @@
 .progress-label,
 .ask-eyebrow,
 .tiers-heading { font-size: var(--type-label); }
+
+/* One site header grid, with each page's own contrast colors. */
+@media screen {
+  :root { --nav-gutter: 56px; --nav-height: 80px; }
+  body > nav,
+  body > .header .wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: var(--nav-height);
+    padding: 0 var(--nav-gutter);
+    width: 100%;
+    margin: 0;
+  }
+  body > .header { position: fixed; inset: 0 0 auto; z-index: 100; border: 0; }
+  body > .header + main { padding-top: var(--nav-height); }
+  body > nav .nav-name,
+  body > .header .home,
+  body > nav .nav-links a,
+  body > nav .nav-links a.nav-aoc,
+  body > .header .topnav a {
+    display: block;
+    min-height: 0;
+    font: 500 11px/1.25 'DM Mono', monospace;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+  }
+  body > nav .nav-name,
+  body > .header .home { flex: none; font-weight: 400; white-space: nowrap; }
+  body > nav .nav-links,
+  body > .header .topnav { display: flex; flex-wrap: nowrap; gap: 32px; padding: 0; margin: 0; align-items: center; }
+  .host-cover { width: calc(100% - 2 * (var(--nav-gutter) - clamp(12px, 2vw, 24px) - 1px)); }
+  @media (max-width: 768px) {
+    :root { --nav-gutter: 24px; --nav-height: 86px; }
+    body > nav .nav-links,
+    body > .header .topnav { gap: 20px; }
+    .host-cover { width: calc(100% - 22px); }
+  }
+  @media (max-width: 540px) {
+    body > nav .nav-links,
+    body > .header .topnav {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+      gap: 6px 10px;
+      text-align: right;
+    }
+    body > nav .nav-name,
+    body > .header .home { font-size: 9px; letter-spacing: .06em; }
+  }
+}
+
+/* Match action buttons without changing their labels or destinations. */
+.hero-cta { flex-wrap: wrap; gap: 8px; }
+.hero-btn,
+button.print-btn,
+.cover-footer .btn,
+.paper .btn.listen,
+.ask-cta,
+.tier-btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 44px;
+  max-width: 100%;
+  padding: 9px 14px;
+  font: 500 11px/1.25 'DM Mono', monospace;
+  letter-spacing: .08em;
+  text-align: center;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+.cover-footer { gap: 8px; }
+@media (max-width: 400px) {
+  .cover-footer .btn { padding-inline: 9px; }
+}
+.tier-btn { width: 100%; }
+@media print { button.print-btn { display: none; } }
