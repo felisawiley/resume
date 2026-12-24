@@ -59,7 +59,14 @@
 
 /* One site header grid, with each page's own contrast colors. */
 @media screen {
-  :root { --nav-gutter: 56px; --nav-height: 80px; }
+  :root { --nav-gutter: 56px; --nav-height: 80px; --content-max: 1120px; }
+  /* Home, Resume, and Talks & Webinars share the same centered screen frame. */
+  body > .container,
+  body > footer > .container {
+    max-width: var(--content-max);
+    margin-inline: auto;
+    padding-inline: var(--nav-gutter);
+  }
   body > nav,
   body > .header .wrap {
     display: flex;
