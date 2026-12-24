@@ -59,13 +59,39 @@
 
 /* One site header grid, with each page's own contrast colors. */
 @media screen {
-  :root { --nav-gutter: 56px; --nav-height: 80px; --content-max: 1120px; }
-  /* Home, Resume, and Talks & Webinars share the same centered screen frame. */
+  :root {
+    --nav-gutter: 56px;
+    --nav-height: 80px;
+    --archive-frame: 1140px;
+    --archive-gutter: 40px;
+  }
+  /* Match the original AoC archive's width and symmetric gutters. */
   body > .container,
-  body > footer > .container {
-    max-width: var(--content-max);
+  body > footer > .container,
+  main > section > .wrap:not(.host-cover),
+  main > section.wrap,
+  body > footer.footer > .wrap,
+  body > .book-intro,
+  body > .progress-section,
+  body > .ask-section,
+  body > .tiers-section,
+  body > .thanks-section,
+  body:has(> .book-intro) > footer {
+    width: min(var(--archive-frame), calc(100% - 2 * var(--archive-gutter)));
+    max-width: none;
     margin-inline: auto;
-    padding-inline: var(--nav-gutter);
+    padding-inline: 0;
+  }
+  /* The podcast cover keeps its own internal padding and artwork. */
+  main > .cover-hero > .host-cover {
+    width: min(var(--archive-frame), calc(100% - 2 * var(--archive-gutter)));
+  }
+  body > .thanks-section p {
+    max-width: 42rem;
+    margin-inline: auto;
+  }
+  @media (max-width: 760px) {
+    :root { --archive-gutter: 19px; }
   }
   body > nav,
   body > .header .wrap {
@@ -95,12 +121,10 @@
   body > .header .home { flex: none; font-weight: 400; white-space: nowrap; }
   body > nav .nav-links,
   body > .header .topnav { display: flex; flex-wrap: nowrap; gap: 32px; padding: 0; margin: 0; align-items: center; }
-  .host-cover { width: calc(100% - 2 * (var(--nav-gutter) - clamp(12px, 2vw, 24px) - 1px)); }
   @media (max-width: 768px) {
     :root { --nav-gutter: 24px; --nav-height: 86px; }
     body > nav .nav-links,
     body > .header .topnav { gap: 20px; }
-    .host-cover { width: calc(100% - 22px); }
   }
   @media (max-width: 540px) {
     body > nav .nav-links,
