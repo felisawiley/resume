@@ -1,0 +1,58 @@
+/* Shared scale for feewiley.co. Navigation and UI controls keep their own sizes. */
+:root {
+  --type-page-title: clamp(40px, 5vw, 64px);
+  --type-section-title: 28px;
+  --type-item-title: 18px;
+  --type-prose: 18px;
+  --type-label: 14px;
+}
+
+.hero-name,
+.page-title,
+.host-cover h1,
+.book-intro h1 { font-size: var(--type-page-title); }
+
+.host-cover h1 { line-height: 0.98; }
+
+.webinar-title,
+.section-title,
+#latest-heading,
+.episode-title,
+#host-heading,
+.ask-heading { font-size: var(--type-section-title); line-height: 1.15; }
+
+.work-title,
+.exp-role,
+.season summary,
+.row-name,
+.tier-name { font-size: var(--type-item-title); }
+
+.hero-tagline,
+.hero-bio,
+.work-desc,
+.now-val,
+.page-lead,
+.webinar-desc,
+.webinar-subtitle,
+.cover-description,
+.summary,
+.archive-head p,
+.host p:not(.label),
+.book-col p,
+.ask-body,
+.tier-desc,
+.thanks-section p { font-size: var(--type-prose); }
+
+.section-label,
+.resume-section-label,
+.page-eyebrow,
+.hero-greeting,
+.webinar-meta,
+.cover-kicker,
+.paper .label,
+.host .label,
+.book-eyebrow,
+.book-col-label,
+.progress-label,
+.ask-eyebrow,
+.tiers-heading { font-size: var(--type-label); }
