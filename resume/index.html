@@ -420,37 +420,6 @@
     to   { opacity: 1; transform: translateY(0); }
   }
 
-  /* ── PRINT ── */
-  @media print {
-    body::before { display: none; }
-    nav { display: none; }
-    .print-btn { display: none; }
-    footer { display: none; }
-
-    body { background: #fff; }
-
-    .container { padding: 0 32px; }
-
-    .page-header {
-      padding: 32px 0 24px;
-    }
-
-    .resume-body { padding: 20px 0 32px; }
-
-    .section-label,
-    .section-content { padding-top: 12px; padding-bottom: 16px; }
-
-    .section-label.first,
-    .section-content.first { padding-bottom: 12px; }
-
-    .exp-list { gap: 24px; }
-
-    @page {
-      margin: 0.5in;
-      size: letter;
-    }
-  }
-
   @media (max-width: 768px) {
     nav { padding: 20px 24px; }
     .nav-links { gap: 20px; flex-wrap: wrap; justify-content: flex-end; }
@@ -469,6 +438,37 @@
 @media(max-width:540px){nav .nav-name{font-size:9px;letter-spacing:.06em;white-space:nowrap;flex:0 0 auto}}
 </style>
 <link rel="stylesheet" href="/site-typography.css">
+<style media="print">
+  @page { size: letter; margin: .52in .62in; }
+  :root { --ink: #141210; --ink-mid: #262321; --ink-dim: #3d3936; --amber: #4a3e30; }
+  html, body { height: auto; min-height: 0; background: #fff; }
+  body::before, nav, .print-btn, footer { display: none; }
+  .container { width: 100%; max-width: none; padding: 0; }
+  .page-header, .resume-body { animation: none; }
+  .page-header { flex-direction: row; align-items: flex-end; gap: 8pt; padding: 0 0 8pt; }
+  .page-header-right { align-items: flex-end; gap: 3pt; }
+  .page-title { font-size: 25pt; line-height: 1; }
+  .page-eyebrow { font-size: 9pt; margin-bottom: 5pt; }
+  .contact-line { font-size: 8.5pt; letter-spacing: 0; }
+  .resume-body { display: block; padding: 0; }
+  .section-label, .section-label.first { border: 0; break-after: avoid; font-size: 9pt; opacity: 1; padding: 8pt 0 3pt; }
+  .section-content, .section-content.first { border: 0; padding: 0 0 3pt; }
+  .summary-text { max-width: none; }
+  .summary-text, .exp-bullets li, .skill-group-items { font-size: 11pt; line-height: 1.2; }
+  .exp-list, .edu-list { display: block; }
+  .exp-item, .edu-item, .skill-group { break-inside: avoid; }
+  .exp-item + .exp-item, .edu-item + .edu-item { margin-top: 6pt; }
+  .exp-header { gap: 3pt; margin-bottom: 2pt; }
+  .exp-title, .edu-degree { font-size: 11.5pt; line-height: 1.15; margin-bottom: 0; }
+  .exp-dates, .exp-company, .edu-school, .edu-detail, .skill-group-label { font-size: 8.5pt; line-height: 1.2; letter-spacing: .025em; opacity: 1; }
+  .exp-company, .edu-school, .skill-group-label { margin-bottom: 2pt; }
+  .exp-merged .exp-role + .exp-role { margin-top: 4pt; }
+  .exp-bullets { display: block; padding-inline-start: 12pt; list-style: disc; }
+  .exp-bullets li { display: list-item; margin-bottom: 1pt; }
+  .exp-bullets li::before { content: none; }
+  .skills-grid { grid-template-columns: 1fr 1fr; gap: 5pt 14pt; }
+  .print-page-two { break-before: page; }
+</style>
 </head>
 <body>
 
@@ -583,7 +583,7 @@
     </div>
 
     <!-- RESEARCH -->
-    <div class="section-label">Research</div>
+    <div class="section-label print-page-two">Research</div>
     <div class="section-content">
       <div class="exp-list">
 
