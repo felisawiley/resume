@@ -60,6 +60,7 @@
 /* One site header grid, with each page's own contrast colors. */
 @media screen {
   :root {
+    --type-prose: clamp(1.125rem, calc(1rem + .35vw), 1.3125rem);
     --nav-gutter: 56px;
     --nav-height: 80px;
     --archive-frame: 1140px;
@@ -86,13 +87,39 @@
   main > .cover-hero > .host-cover {
     width: min(var(--archive-frame), calc(100% - 2 * var(--archive-gutter)));
   }
-  body > .thanks-section p {
-    max-width: 42rem;
-    margin-inline: auto;
-  }
+  /* Let prose use its column without changing intentional image and card grids. */
+  .hero-tagline,
+  .hero-bio,
+  .summary-text,
+  .page-lead,
+  .latest .summary,
+  .host p:not(.label),
+  .ask-body,
+  body > .thanks-section p { max-width: none; }
+  .summary-text,
+  .episode-description { font-size: var(--type-prose); }
   @media (max-width: 760px) {
     :root { --archive-gutter: 19px; }
   }
+  /* Tighten the transition from the page heading into its first content. */
+  .container > .hero-grid { padding-bottom: 24px; }
+  .container > .page-header { padding-bottom: 28px; }
+  .page-header + .resume-body { padding-top: 22px; }
+  .page-header + .webinars-section { padding-top: 30px; }
+  main > .cover-hero { padding-bottom: 16px; }
+  main .cover-hero + .paper > .latest { padding-top: 28px; }
+  body > .book-intro h1 { margin-bottom: 20px; }
+  body > .book-intro .book-rule { margin-bottom: 24px; }
+
+  @media (max-width: 768px) {
+    .container > .hero-grid { padding-bottom: 20px; }
+    .container > .page-header { padding-bottom: 22px; }
+    .page-header + .resume-body { padding-top: 18px; }
+    .page-header + .webinars-section { padding-top: 24px; }
+    main > .cover-hero { padding-bottom: 12px; }
+    main .cover-hero + .paper > .latest { padding-top: 22px; }
+  }
+
   body > nav,
   body > .header .wrap {
     display: flex;
