@@ -11,7 +11,9 @@
 <meta property="og:title" content="Architect of Calm with Felisa Wiley">
 <meta property="og:description" content="The science of stress and what actually works in real life.">
 <meta property="og:url" content="https://feewiley.co/aoc/">
-<meta property="og:image" content="https://feewiley.co/assets/images/aoc-show-detail.jpg">
+<meta property="og:image" content="https://feewiley.co/assets/images/og-aoc.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -99,8 +101,33 @@ body{font-size:18px;line-height:1.6}
 .archive-description{margin-inline-start:calc(4.1rem + 15px)}
 .archive-description .episode-description{padding-bottom:12px}
 @media(max-width:760px){.archive-description{margin-inline-start:calc(2.45rem + 8px)}}
+/* Show cover banner */
+.cover-hero .host-cover{width:min(1080px,100% - 32px)}.show-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,52px);align-items:center}.show-art{width:100%;height:auto}.show-grid h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.show-grid .cover-description{color:var(--cream)}.show-grid .cover-kicker{color:var(--gold)}.show-grid .cover-footer{margin-top:28px}@media(max-width:760px){.show-grid{grid-template-columns:1fr}}
 </style>
 <link rel="stylesheet" href="/site-typography.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "PodcastSeries",
+  "name": "Architect of Calm",
+  "url": "https://feewiley.co/aoc/",
+  "description": "Conversations about the science of stress and how people build calm into lives that aren't slowing down.",
+  "image": "https://feewiley.co/assets/images/aoc-show-cover.jpg",
+  "webFeed": "https://rss.buzzsprout.com/2370230.rss",
+  "author": {
+    "@type": "Person",
+    "@id": "https://feewiley.co/#person",
+    "name": "Felisa Wiley",
+    "alternateName": "Fee Wiley",
+    "url": "https://feewiley.co/"
+  },
+  "sameAs": [
+    "https://open.spotify.com/show/7gPqBgYccM6GZb5tQmeY8F",
+    "https://podcasts.apple.com/us/podcast/architect-of-calm/id1757421711",
+    "https://www.youtube.com/playlist?list=PLogDGrFZp8TnffRK-cUolUDG3DVZ7xLrH"
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -108,12 +135,12 @@ body{font-size:18px;line-height:1.6}
 <main id="main">
 <section class="hero cover-hero" aria-labelledby="show-title">
 <svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs><filter id="cover-duotone" color-interpolation-filters="sRGB"><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncR type="table" tableValues=".04 .13 .37 .62 .87 .98"/><feFuncG type="table" tableValues=".10 .23 .41 .63 .80 .94"/><feFuncB type="table" tableValues=".10 .22 .36 .55 .68 .82"/></feComponentTransfer></filter></defs></svg>
-<div class="wrap host-cover">
-<h1 id="show-title">Architect <em>of</em> Calm</h1>
-<div class="cover-scene"><div class="cover-copy"><p class="cover-kicker mono">The podcast</p><p class="cover-description">What does it cost you to be the one who handles everything? Felisa Wiley talks with the people who study stress and the people who live it, pairing the research with what actually works in real life.</p></div><div class="cover-arch"><img src="/assets/images/profile_pic.jpg" width="1856" height="2784" alt="Felisa Wiley smiling in a white top."></div></div>
-<p class="cover-caption"><span class="mono">Hosted by</span><strong>Felisa Wiley</strong></p>
-<div class="cover-footer"><div class="button-group" aria-label="Listen or watch"><a class="btn primary" href="https://open.spotify.com/show/7gPqBgYccM6GZb5tQmeY8F" target="_blank" rel="noopener">Spotify</a><a class="btn" href="https://podcasts.apple.com/us/podcast/architect-of-calm/id1757421711" target="_blank" rel="noopener">Apple Podcasts</a><a class="btn" href="https://www.youtube.com/playlist?list=PLogDGrFZp8TnffRK-cUolUDG3DVZ7xLrH" target="_blank" rel="noopener">YouTube</a></div><a class="jump" href="#episodes">Browse episodes ↓</a></div>
-</div></section>
+<div class="wrap host-cover"><div class="show-grid">
+<img class="show-art" src="/assets/images/aoc-show-cover.jpg" width="1400" height="1400" alt="Architect of Calm with Felisa Wiley">
+<div><h1 id="show-title">Architect <em>of</em> Calm</h1><p class="cover-kicker mono">The podcast</p><p class="cover-description">What does it cost you to be the one who handles everything? Felisa Wiley talks with the people who study stress and the people who live it, pairing the research with what actually works in real life.</p>
+<div class="cover-footer"><div class="button-group" aria-label="Listen or watch"><a class="btn primary" href="https://open.spotify.com/show/7gPqBgYccM6GZb5tQmeY8F" target="_blank" rel="noopener">Spotify</a><a class="btn" href="https://podcasts.apple.com/us/podcast/architect-of-calm/id1757421711" target="_blank" rel="noopener">Apple Podcasts</a><a class="btn" href="https://www.youtube.com/playlist?list=PLogDGrFZp8TnffRK-cUolUDG3DVZ7xLrH" target="_blank" rel="noopener">YouTube</a></div><a class="jump" href="#episodes">Browse episodes ↓</a></div></div>
+</div></div>
+</section>
 <div class="paper">
 <section class="latest wrap" aria-labelledby="latest-heading"><div class="latest-grid">
 <img class="episode-art" id="latest-art" src="/assets/images/aoc-latest-episode.jpg" width="290" height="290" alt="Episode artwork">
